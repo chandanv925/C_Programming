@@ -1,3 +1,10 @@
+/*
+ * Circular Doubly Linked List:
+ * Nodes have previous and next links, and the first/last nodes connect in a
+ * circle. The example demonstrates append, insertion at a position, reversal,
+ * and circular traversal. It combines bidirectional navigation with cycle
+ * behavior, useful for browser-history-like cyclic navigation and schedulers.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

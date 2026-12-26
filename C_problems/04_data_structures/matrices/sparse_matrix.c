@@ -1,3 +1,10 @@
+/*
+ * Sparse Matrix:
+ * Stores only non-zero entries as (row, column, value) triples instead of
+ * allocating a full two-dimensional array. Supports set/get and transpose.
+ * Use it for large matrices with few non-zero values, such as graph adjacency,
+ * scientific data, and sparse machine-learning inputs.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

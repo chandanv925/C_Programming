@@ -1,3 +1,10 @@
+/*
+ * AVL Tree:
+ * A self-balancing binary search tree whose left/right subtree heights differ
+ * by at most one. Insertions update heights and apply left/right rotations when
+ * needed, keeping lookup, insertion, and deletion near O(log n). Use it when
+ * ordered data requires consistently fast operations.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

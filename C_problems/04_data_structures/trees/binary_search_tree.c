@@ -1,3 +1,10 @@
+/*
+ * Binary Search Tree (BST):
+ * Each node has a smaller left subtree and a larger right subtree. This example
+ * implements insert, search, delete, inorder traversal, and destruction.
+ * Inorder traversal prints values in ascending order. Use a BST for ordered
+ * lookup, insertion, deletion, and range-based operations.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

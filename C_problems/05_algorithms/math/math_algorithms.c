@@ -1,3 +1,10 @@
+/*
+ * Mathematical Algorithms:
+ * Demonstrates binary exponentiation for fast powers, Euclid's algorithm for
+ * greatest common divisor, and the sieve of Eratosthenes for finding primes.
+ * These methods reduce repeated arithmetic and are useful in number theory,
+ * cryptography basics, modular calculations, and prime generation.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

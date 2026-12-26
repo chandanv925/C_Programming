@@ -1,3 +1,10 @@
+/*
+ * Graph Algorithms:
+ * Uses an adjacency matrix to demonstrate breadth-first search (BFS),
+ * depth-first search (DFS), and Dijkstra's shortest-path algorithm. BFS finds
+ * shortest paths in unweighted graphs, DFS explores complete branches, and
+ * Dijkstra handles non-negative weighted graphs.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 #include <limits.h>

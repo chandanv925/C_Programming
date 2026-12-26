@@ -1,3 +1,10 @@
+/*
+ * Array ADT:
+ * Stores integers in a fixed-capacity array and tracks the active length.
+ * Demonstrates append, indexed insert/delete, display, linear and binary
+ * search, recursive binary search, reversal, and merging sorted arrays.
+ * Use it to understand contiguous storage and how shifting changes cost.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 struct Array

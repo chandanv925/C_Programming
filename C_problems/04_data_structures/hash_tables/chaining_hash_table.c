@@ -1,3 +1,9 @@
+/*
+ * Hash Table with Separate Chaining:
+ * Maps string keys to integer values using a hash function and linked lists
+ * for collisions. Supports put/update, get, remove, and destroy. Use it for
+ * fast dictionary-like lookup when average O(1) access is desired.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

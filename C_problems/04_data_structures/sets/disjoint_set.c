@@ -1,3 +1,9 @@
+/*
+ * Disjoint Set (Union-Find):
+ * Tracks which elements belong to the same group. Supports find with path
+ * compression and union by rank. Use it for connected components, cycle
+ * detection in graphs, Kruskal's algorithm, and grouping dynamic connections.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

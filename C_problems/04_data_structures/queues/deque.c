@@ -1,3 +1,9 @@
+/*
+ * Double-Ended Queue (Deque):
+ * A circular-array container that allows insertion and removal at either end.
+ * Supports push/pop from the front and back. Use it for sliding-window
+ * problems, palindrome checks, and algorithms that need FIFO and LIFO access.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

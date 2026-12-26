@@ -1,3 +1,10 @@
+/*
+ * Bit Manipulation Algorithms:
+ * Performs common operations directly on binary representation. Demonstrates
+ * set-bit counting, power-of-two testing, and get/set/clear/toggle operations.
+ * Use these techniques for flags, masks, compact storage, and low-level
+ * performance-sensitive logic.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

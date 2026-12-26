@@ -1,4 +1,11 @@
-
+/*
+ * Singly Linked List:
+ * Each node stores one value and a pointer to the next node.
+ * Covers creation, counting, display, min/max, sum, indexed insert/delete,
+ * iterative/recursive search, duplicate removal, reversal, merge, and loop
+ * detection. It is useful when frequent insertion/deletion is more important
+ * than random-access speed.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 #include <limits.h>

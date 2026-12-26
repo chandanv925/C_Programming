@@ -1,3 +1,10 @@
+/*
+ * Backtracking:
+ * Searches a decision space by trying choices, undoing them when they fail,
+ * and continuing with the remaining options. Demonstrates N-Queens constraint
+ * placement and subset generation. Use it for puzzles, combinations,
+ * permutations, and constraint-satisfaction problems.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdbool.h>

@@ -1,3 +1,9 @@
+/*
+ * Trie (Prefix Tree):
+ * Stores lowercase words character by character, sharing common prefixes.
+ * Supports insertion, exact word search, and prefix search. Use it for
+ * autocomplete, spell checking, dictionary lookup, and prefix-based filtering.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdbool.h>

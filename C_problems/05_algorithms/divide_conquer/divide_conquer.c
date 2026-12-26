@@ -1,3 +1,9 @@
+/*
+ * Divide-and-Conquer:
+ * Splits a problem into smaller subproblems, solves each part, then combines
+ * the results. This example finds the maximum contiguous subarray sum by
+ * comparing the left, right, and crossing-middle solutions.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 #include <limits.h>

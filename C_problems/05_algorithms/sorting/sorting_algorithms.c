@@ -1,3 +1,10 @@
+/*
+ * Sorting Algorithms:
+ * Demonstrates bubble, selection, insertion, merge, quick, and heap sort.
+ * The examples compare simple O(n^2) teaching sorts with O(n log n) sorts,
+ * including stable merge sort and in-place quick/heap sort. Use this file to
+ * understand tradeoffs between speed, memory, stability, and simplicity.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

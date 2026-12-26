@@ -1,3 +1,10 @@
+/*
+ * Graph with Adjacency Lists:
+ * Represents vertices as array positions and outgoing edges as linked lists.
+ * Supports edge insertion/removal, edge lookup, breadth-first traversal, and
+ * destruction. Use adjacency lists for sparse graphs such as networks, maps,
+ * dependency graphs, and social connections.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

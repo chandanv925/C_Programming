@@ -1,3 +1,9 @@
+/*
+ * Priority Queue:
+ * Stores value/priority pairs in a max-heap so the highest-priority item is
+ * removed first. Supports create, push, pop, and destroy. Use it for task
+ * scheduling, Dijkstra's algorithm, event simulation, and urgent-job queues.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

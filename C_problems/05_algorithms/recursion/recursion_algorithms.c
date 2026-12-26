@@ -1,3 +1,10 @@
+/*
+ * Recursion Algorithms:
+ * Shows how a function can solve a problem by calling itself with a smaller
+ * input. Demonstrates factorial, recursive Fibonacci, and Tower of Hanoi.
+ * Recursion is useful for self-similar problems, trees, and divide-and-conquer
+ * solutions, but requires a clear base case.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

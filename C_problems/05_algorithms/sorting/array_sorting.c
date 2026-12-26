@@ -1,3 +1,9 @@
+/*
+ * Array Sorting Example:
+ * A learning-focused array structure that demonstrates sortedness checking,
+ * bubble sort, selection sort, and merge sort. It also shows how sorting can
+ * be performed on the array stored inside a structure.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

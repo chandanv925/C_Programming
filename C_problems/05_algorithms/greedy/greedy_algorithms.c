@@ -1,3 +1,9 @@
+/*
+ * Greedy Algorithms:
+ * Builds a solution by choosing the locally best option at each step.
+ * Demonstrates activity selection and fractional knapsack. Greedy methods are
+ * appropriate when a local choice can be proven to lead to a global optimum.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

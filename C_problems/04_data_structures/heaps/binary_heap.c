@@ -1,3 +1,9 @@
+/*
+ * Binary Min-Heap:
+ * A complete binary tree stored in an array, with the smallest value at the
+ * root. Supports insert and extract-min while maintaining heap order. Use it
+ * for priority scheduling, heap sort, and finding the smallest item repeatedly.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

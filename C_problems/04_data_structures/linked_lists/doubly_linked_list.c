@@ -1,3 +1,10 @@
+/*
+ * Doubly Linked List:
+ * Every node links to both its previous and next node. This example shows
+ * append, forward traversal, and in-place reversal. Bidirectional links make
+ * backward traversal and deleting a known node easier than in a singly linked
+ * list, at the cost of extra pointer memory.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

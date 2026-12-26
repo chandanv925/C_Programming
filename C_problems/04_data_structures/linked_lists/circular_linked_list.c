@@ -1,3 +1,10 @@
+/*
+ * Circular Linked List:
+ * The final node points back to the head, so traversal repeats until the
+ * starting node is reached again. Demonstrates creation, display, recursive
+ * display, length, insertion, and deletion. Useful for round-robin scheduling,
+ * repeating playlists, and processes that continuously cycle through nodes.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

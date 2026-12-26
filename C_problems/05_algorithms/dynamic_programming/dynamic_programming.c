@@ -1,3 +1,10 @@
+/*
+ * Dynamic Programming:
+ * Solves problems by storing results for smaller subproblems instead of
+ * recomputing them. Demonstrates Fibonacci, longest common subsequence,
+ * 0/1 knapsack, and longest increasing subsequence. Use DP when a problem has
+ * overlapping subproblems and optimal substructure.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

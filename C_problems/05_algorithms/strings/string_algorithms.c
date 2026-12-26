@@ -1,3 +1,10 @@
+/*
+ * String Matching Algorithms:
+ * Finds a pattern inside a text. KMP uses a prefix table to avoid rechecking
+ * characters, while Rabin-Karp uses rolling hashes and verifies hash matches.
+ * Use these algorithms for search, text editors, plagiarism detection, and
+ * repeated substring processing.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

@@ -1,3 +1,10 @@
+/*
+ * Circular Array Queue:
+ * A first-in-first-out (FIFO) container that reuses empty array positions by
+ * wrapping the front index. Supports enqueue, dequeue, front lookup, creation,
+ * and destruction. Use it for task scheduling, buffering, and breadth-first
+ * traversal.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

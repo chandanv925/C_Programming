@@ -1,3 +1,10 @@
+/*
+ * Array Stack:
+ * A last-in-first-out (LIFO) container backed by a dynamic array. The top
+ * index identifies the next insertion position. Supports push, pop, peek,
+ * creation, and destruction. Use stacks for expression evaluation, undo
+ * operations, function-call simulation, and depth-first traversal.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 

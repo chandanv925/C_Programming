@@ -1,3 +1,9 @@
+/*
+ * Searching Algorithms:
+ * Linear search scans every element and works on unsorted data. Binary search
+ * repeatedly halves a sorted array for faster lookup. This file demonstrates
+ * both methods and shows when each one is appropriate.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 
