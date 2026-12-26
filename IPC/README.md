@@ -1,15 +1,17 @@
-Let's break down the `pthread_create()` function and its arguments:
+# Inter-Process Communication Learning Notes
 
-```c
-int pthread_create(pthread_t *thread, const pthread_attr_t *attr,
-                   void *(*start_routine) (void *), void *arg);
-```
+This folder contains ordered notes and runnable C examples for operating-system
+and IPC concepts.
 
-- **`thread`**: This is a pointer to a `pthread_t` variable where the thread identifier (ID) will be stored if the thread creation is successful. The `pthread_t` type is an opaque data type representing a thread ID.
-  - **Return value**: If the function call succeeds, it returns 0. Otherwise, it returns an error code indicating the reason for failure.
+## Topics
 
-- **`attr`**: This argument allows you to specify attributes for the new thread, such as its scheduling policy, stack size, etc. If you pass `NULL`, default attributes will be used.
+1. [System calls](01_system_calls/README.md)
+2. [Processes and threads](02_processes_and_threads/README.md)
+3. [Interrupts](03_interrupts/README.md)
+4. [Mutexes and semaphores](04_mutexes_and_semaphores/README.md)
+5. [Inter-process communication](05_interprocess_communication/README.md)
+6. [Scheduling](06_scheduling/README.md)
 
-- **`start_routine`**: This is a pointer to the function that the thread will execute once it starts. The function must take a single `void *` argument and return a `void *`. This argument specifies the entry point of the thread.
+## Runnable example
 
-- **`arg`**: This is a pointer to an argument that will be passed to the `start_routine` function when the thread is created. It can be used to pass data to the thread.
+- [Creating and joining a POSIX thread](02_processes_and_threads/examples/pthread_create.c)

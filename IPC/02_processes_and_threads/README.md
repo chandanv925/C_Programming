@@ -841,3 +841,20 @@ Threads are essential for concurrent execution in modern operating systems and a
 |**Resource**|Sharing	Processes do not share resources directly and require IPC mechanisms to do so.|Threads share resources such as memory, file handles, and more within the same process.|
 |**Operating**|System Support	The OS treats each process separately, with its own process control block (PCB).|Threads are supported within the process context and have thread control blocks (TCBs) but share the PCB of the parent process.|
 
+## `pthread_create()` API
+
+```c
+int pthread_create(pthread_t *thread, const pthread_attr_t *attr,
+                   void *(*start_routine)(void *), void *arg);
+```
+
+- **`thread`**: Stores the new thread identifier after successful creation.
+- **`attr`**: Specifies thread attributes. Pass `NULL` to use the defaults.
+- **`start_routine`**: The function executed by the new thread. It receives one
+  `void *` argument and returns a `void *`.
+- **`arg`**: The argument passed to `start_routine`.
+
+The function returns `0` on success. Otherwise, it returns a POSIX error code.
+The runnable example is in
+[examples/pthread_create.c](examples/pthread_create.c).
+
